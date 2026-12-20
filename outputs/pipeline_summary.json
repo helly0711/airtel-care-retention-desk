@@ -1,0 +1,111 @@
+{
+  "part_a": {
+    "ingest": {
+      "tickets_ingested": 3582,
+      "raw_rows_received": 3594,
+      "overlap_duplicates_removed": 12,
+      "api_calls": 41,
+      "retries_429": 4,
+      "retries_timeout": 1,
+      "output_path": "outputs\\tickets_ingested.json"
+    },
+    "cleaning": {
+      "raw_rows": 2450,
+      "exact_duplicates_removed": 30,
+      "stale_duplicates_removed": 20,
+      "unique_subscribers": 2400,
+      "missing_charges": 60,
+      "nonpositive_charges": 8,
+      "missing_tenure": 90,
+      "impossible_tenure": 6,
+      "missing_support_calls": 25,
+      "orphan_plan_ids": 7,
+      "missing_plan_ids": 5,
+      "billing_inconsistencies_fixed": 110,
+      "unparseable_signup_dates": 18
+    }
+  },
+  "part_b": {
+    "reconciliation": {
+      "table_counts": {
+        "plans": 8,
+        "agents": 30,
+        "subscribers": 2400,
+        "monthly_usage": 14400,
+        "tickets": 3582
+      },
+      "foreign_key_violations": 0,
+      "billing_mismatches_in_db": 0,
+      "retired_plan_P08_subscribers": 0,
+      "queries_executed": 6
+    },
+    "features": {
+      "rows": 2400,
+      "columns": [
+        "subscriber_id",
+        "city",
+        "plan_id",
+        "line",
+        "monthly_price_inr",
+        "data_cap_gb",
+        "contract",
+        "tenure_months",
+        "monthly_charges_inr",
+        "total_billed_inr",
+        "support_calls_30d",
+        "autopay_flag",
+        "churned",
+        "avg_data_gb",
+        "last_month_gb",
+        "prev_5m_avg_gb",
+        "ticket_count_90d",
+        "high_priority_tickets",
+        "billing_tickets",
+        "router_tickets",
+        "cancellation_tickets",
+        "avg_ticket_res_hours",
+        "usage_drop_ratio",
+        "cap_utilization",
+        "charge_premium_inr"
+      ],
+      "path": "outputs\\features.csv"
+    }
+  },
+  "part_c_churn_rate": 0.1383,
+  "part_d_best_model": "logistic_balanced",
+  "part_d_optimal_threshold": {
+    "tp": 55,
+    "fp": 58,
+    "fn": 11,
+    "tn": 356,
+    "targeted": 113,
+    "net_savings_inr": 27600.0,
+    "threshold": 0.48,
+    "f1": 0.6145
+  },
+  "part_e": {
+    "extraction": {
+      "total_tickets": 3582,
+      "valid_first_try": 2734,
+      "recovered_on_retry": 760,
+      "permanent_failures": 88,
+      "overall_success_rate": 0.9754
+    },
+    "guard_eval": {
+      "total": 14,
+      "correct": 14,
+      "accuracy": 1.0,
+      "mismatches": []
+    },
+    "rag_eval": {
+      "total_questions": 40,
+      "in_scope_questions": 30,
+      "in_scope_hit_at_2": 0.8333,
+      "in_scope_top1_exact": 0.7667,
+      "in_scope_answered_non_fallback": 21,
+      "oos_questions": 10,
+      "oos_fallback_accuracy": 1.0
+    },
+    "priority_queue_rows": 3582
+  }
+}

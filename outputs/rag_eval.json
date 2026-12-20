@@ -1,0 +1,9 @@
+{
+  "total_questions": 40,
+  "in_scope_questions": 30,
+  "in_scope_hit_at_2": 0.8333,
+  "in_scope_top1_exact": 0.7667,
+  "in_scope_answered_non_fallback": 21,
+  "oos_questions": 10,
+  "oos_fallback_accuracy": 1.0
+}

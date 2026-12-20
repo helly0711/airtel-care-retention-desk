@@ -1,0 +1,64 @@
+{
+  "overall_churn_rate": 0.1383,
+  "total_subscribers": 2400,
+  "churned_subscribers": 332,
+  "chi2_contract_vs_churn": {
+    "chi2": 109.8606,
+    "dof": 2,
+    "p_value": 1.3933596957544595e-24
+  },
+  "churn_driver_tests": {
+    "tenure_months": {
+      "churned_mean": 22.8916,
+      "retained_mean": 30.9115,
+      "mannwhitney_u": 248611.5,
+      "mannwhitney_p": 6.525173180553072e-16,
+      "welch_t": -8.9261,
+      "welch_p": 9.924421783835947e-18
+    },
+    "monthly_charges_inr": {
+      "churned_mean": 807.4337,
+      "retained_mean": 621.9787,
+      "mannwhitney_u": 467537.0,
+      "mannwhitney_p": 2.4256753829537198e-26,
+      "welch_t": 10.6573,
+      "welch_p": 1.5120037894013105e-23
+    },
+    "support_calls_30d": {
+      "churned_mean": 1.5813,
+      "retained_mean": 0.8883,
+      "mannwhitney_u": 455574.5,
+      "mannwhitney_p": 3.639537210988232e-24,
+      "welch_t": 9.7867,
+      "welch_p": 2.2492628188709946e-20
+    },
+    "usage_drop_ratio": {
+      "churned_mean": 0.7673,
+      "retained_mean": 0.971,
+      "mannwhitney_u": 88253.0,
+      "mannwhitney_p": 5.614148450440849e-105,
+      "welch_t": -26.1203,
+      "welch_p": 1.8101456295062483e-88
+    },
+    "ticket_count_90d": {
+      "churned_mean": 2.512,
+      "retained_mean": 1.3288,
+      "mannwhitney_u": 484666.0,
+      "mannwhitney_p": 1.1374964136299436e-35,
+      "welch_t": 12.1087,
+      "welch_p": 7.59139787354045e-29
+    }
+  },
+  "agent_before_after_test": {
+    "mean_before": 27.763,
+    "mean_after": 25.297,
+    "mean_improvement_hours": 2.467,
+    "paired_t": 4.819,
+    "paired_p": 4.194968268798859e-05,
+    "wilcoxon_p": 6.292125216866573e-05
+  },
+  "ticket_resolution_by_category_kruskal": {
+    "h_stat": 884.378,
+    "p_value": 6.39728895773207e-189
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "table_counts": {
+    "plans": 8,
+    "agents": 30,
+    "subscribers": 2400,
+    "monthly_usage": 14400,
+    "tickets": 3582
+  },
+  "foreign_key_violations": 0,
+  "billing_mismatches_in_db": 0,
+  "retired_plan_P08_subscribers": 0
+}

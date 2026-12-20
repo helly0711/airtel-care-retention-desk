@@ -1,0 +1,415 @@
+{
+  "churn_by_contract": [
+    {
+      "contract": "month-to-month",
+      "subscribers": 1298,
+      "churned_count": 267,
+      "churn_rate_pct": 20.57,
+      "avg_monthly_charges_inr": 643.74,
+      "avg_tenure_months": 24.2
+    },
+    {
+      "contract": "one-year",
+      "subscribers": 619,
+      "churned_count": 45,
+      "churn_rate_pct": 7.27,
+      "avg_monthly_charges_inr": 665.07,
+      "avg_tenure_months": 31.9
+    },
+    {
+      "contract": "two-year",
+      "subscribers": 483,
+      "churned_count": 20,
+      "churn_rate_pct": 4.14,
+      "avg_monthly_charges_inr": 635.75,
+      "avg_tenure_months": 42.0
+    }
+  ],
+  "churn_by_city": [
+    {
+      "city": "Kolkata",
+      "subscribers": 224,
+      "churned_count": 37,
+      "churn_rate_pct": 16.52,
+      "churned_mrr_inr": 31843
+    },
+    {
+      "city": "Mumbai",
+      "subscribers": 397,
+      "churned_count": 62,
+      "churn_rate_pct": 15.62,
+      "churned_mrr_inr": 47108
+    },
+    {
+      "city": "Delhi",
+      "subscribers": 455,
+      "churned_count": 67,
+      "churn_rate_pct": 14.73,
+      "churned_mrr_inr": 49453
+    },
+    {
+      "city": "Pune",
+      "subscribers": 220,
+      "churned_count": 28,
+      "churn_rate_pct": 12.73,
+      "churned_mrr_inr": 22862
+    },
+    {
+      "city": "Hyderabad",
+      "subscribers": 268,
+      "churned_count": 34,
+      "churn_rate_pct": 12.69,
+      "churned_mrr_inr": 29296
+    },
+    {
+      "city": "Jaipur",
+      "subscribers": 144,
+      "churned_count": 18,
+      "churn_rate_pct": 12.5,
+      "churned_mrr_inr": 15122
+    },
+    {
+      "city": "Bengaluru",
+      "subscribers": 418,
+      "churned_count": 52,
+      "churn_rate_pct": 12.44,
+      "churned_mrr_inr": 44928
+    },
+    {
+      "city": "Chennai",
+      "subscribers": 274,
+      "churned_count": 34,
+      "churn_rate_pct": 12.41,
+      "churned_mrr_inr": 27456
+    }
+  ],
+  "ticket_sla_by_category_channel": [
+    {
+      "category": "billing",
+      "channel": "call",
+      "ticket_count": 420,
+      "open_tickets": 9,
+      "avg_resolution_hours": 23.61,
+      "high_priority_pct": 22.62
+    },
+    {
+      "category": "billing",
+      "channel": "store",
+      "ticket_count": 265,
+      "open_tickets": 6,
+      "avg_resolution_hours": 21.24,
+      "high_priority_pct": 20.38
+    },
+    {
+      "category": "billing",
+      "channel": "app",
+      "ticket_count": 442,
+      "open_tickets": 9,
+      "avg_resolution_hours": 19.25,
+      "high_priority_pct": 19.68
+    },
+    {
+      "category": "cancellation",
+      "channel": "call",
+      "ticket_count": 102,
+      "open_tickets": 2,
+      "avg_resolution_hours": 39.22,
+      "high_priority_pct": 24.51
+    },
+    {
+      "category": "cancellation",
+      "channel": "store",
+      "ticket_count": 55,
+      "open_tickets": 0,
+      "avg_resolution_hours": 32.46,
+      "high_priority_pct": 10.91
+    },
+    {
+      "category": "cancellation",
+      "channel": "app",
+      "ticket_count": 98,
+      "open_tickets": 1,
+      "avg_resolution_hours": 28.66,
+      "high_priority_pct": 26.53
+    },
+    {
+      "category": "other",
+      "channel": "call",
+      "ticket_count": 250,
+      "open_tickets": 6,
+      "avg_resolution_hours": 29.23,
+      "high_priority_pct": 22.4
+    },
+    {
+      "category": "other",
+      "channel": "store",
+      "ticket_count": 149,
+      "open_tickets": 2,
+      "avg_resolution_hours": 25.59,
+      "high_priority_pct": 26.17
+    },
+    {
+      "category": "other",
+      "channel": "app",
+      "ticket_count": 272,
+      "open_tickets": 6,
+      "avg_resolution_hours": 23.15,
+      "high_priority_pct": 17.65
+    },
+    {
+      "category": "roaming",
+      "channel": "call",
+      "ticket_count": 135,
+      "open_tickets": 0,
+      "avg_resolution_hours": 21.11,
+      "high_priority_pct": 17.04
+    },
+    {
+      "category": "roaming",
+      "channel": "store",
+      "ticket_count": 81,
+      "open_tickets": 0,
+      "avg_resolution_hours": 21.0,
+      "high_priority_pct": 19.75
+    },
+    {
+      "category": "roaming",
+      "channel": "app",
+      "ticket_count": 136,
+      "open_tickets": 4,
+      "avg_resolution_hours": 19.05,
+      "high_priority_pct": 17.65
+    },
+    {
+      "category": "router",
+      "channel": "store",
+      "ticket_count": 195,
+      "open_tickets": 7,
+      "avg_resolution_hours": 42.21,
+      "high_priority_pct": 18.97
+    },
+    {
+      "category": "router",
+      "channel": "call",
+      "ticket_count": 275,
+      "open_tickets": 7,
+      "avg_resolution_hours": 41.37,
+      "high_priority_pct": 20.36
+    },
+    {
+      "category": "router",
+      "channel": "app",
+      "ticket_count": 292,
+      "open_tickets": 6,
+      "avg_resolution_hours": 35.21,
+      "high_priority_pct": 20.55
+    },
+    {
+      "category": "sim",
+      "channel": "call",
+      "ticket_count": 155,
+      "open_tickets": 5,
+      "avg_resolution_hours": 16.84,
+      "high_priority_pct": 20.65
+    },
+    {
+      "category": "sim",
+      "channel": "store",
+      "ticket_count": 102,
+      "open_tickets": 4,
+      "avg_resolution_hours": 15.14,
+      "high_priority_pct": 16.67
+    },
+    {
+      "category": "sim",
+      "channel": "app",
+      "ticket_count": 158,
+      "open_tickets": 2,
+      "avg_resolution_hours": 13.82,
+      "high_priority_pct": 15.82
+    }
+  ],
+  "agent_before_after_summary": [
+    {
+      "city": "Pune",
+      "agent_count": 1,
+      "avg_hours_before": 29.3,
+      "avg_hours_after": 25.5,
+      "avg_delta_hours": -3.8
+    },
+    {
+      "city": "Mumbai",
+      "agent_count": 8,
+      "avg_hours_before": 25.94,
+      "avg_hours_after": 22.79,
+      "avg_delta_hours": -3.15
+    },
+    {
+      "city": "Kolkata",
+      "agent_count": 3,
+      "avg_hours_before": 28.9,
+      "avg_hours_after": 25.77,
+      "avg_delta_hours": -3.13
+    },
+    {
+      "city": "Hyderabad",
+      "agent_count": 4,
+      "avg_hours_before": 30.55,
+      "avg_hours_after": 28.27,
+      "avg_delta_hours": -2.27
+    },
+    {
+      "city": "Jaipur",
+      "agent_count": 7,
+      "avg_hours_before": 27.11,
+      "avg_hours_after": 25.0,
+      "avg_delta_hours": -2.11
+    },
+    {
+      "city": "Delhi",
+      "agent_count": 3,
+      "avg_hours_before": 29.63,
+      "avg_hours_after": 27.8,
+      "avg_delta_hours": -1.83
+    },
+    {
+      "city": "Bengaluru",
+      "agent_count": 4,
+      "avg_hours_before": 27.13,
+      "avg_hours_after": 25.57,
+      "avg_delta_hours": -1.55
+    }
+  ],
+  "usage_vs_plan_cap": [
+    {
+      "plan_id": "P01",
+      "plan_name": "Mobile Prepaid 299",
+      "line": "mobile",
+      "data_cap_gb": 42,
+      "subscribers": 541,
+      "avg_monthly_gb": 22.9,
+      "avg_cap_utilization_pct": 54.52
+    },
+    {
+      "plan_id": "P02",
+      "plan_name": "Mobile Prepaid 479",
+      "line": "mobile",
+      "data_cap_gb": 84,
+      "subscribers": 465,
+      "avg_monthly_gb": 45.23,
+      "avg_cap_utilization_pct": 53.85
+    },
+    {
+      "plan_id": "P03",
+      "plan_name": "Mobile Postpaid 599",
+      "line": "mobile",
+      "data_cap_gb": 75,
+      "subscribers": 398,
+      "avg_monthly_gb": 41.4,
+      "avg_cap_utilization_pct": 55.2
+    },
+    {
+      "plan_id": "P04",
+      "plan_name": "Mobile Postpaid 999",
+      "line": "mobile",
+      "data_cap_gb": 150,
+      "subscribers": 191,
+      "avg_monthly_gb": 81.66,
+      "avg_cap_utilization_pct": 54.44
+    },
+    {
+      "plan_id": "P05",
+      "plan_name": "Fibre 499",
+      "line": "broadband",
+      "data_cap_gb": 300,
+      "subscribers": 374,
+      "avg_monthly_gb": 162.79,
+      "avg_cap_utilization_pct": 54.26
+    },
+    {
+      "plan_id": "P06",
+      "plan_name": "Fibre 799",
+      "line": "broadband",
+      "data_cap_gb": 600,
+      "subscribers": 265,
+      "avg_monthly_gb": 323.47,
+      "avg_cap_utilization_pct": 53.91
+    },
+    {
+      "plan_id": "P07",
+      "plan_name": "Fibre 1199",
+      "line": "broadband",
+      "data_cap_gb": 1000,
+      "subscribers": 166,
+      "avg_monthly_gb": 540.23,
+      "avg_cap_utilization_pct": 54.02
+    },
+    {
+      "plan_id": "P08",
+      "plan_name": "Legacy Fibre 399",
+      "line": "broadband",
+      "data_cap_gb": 150,
+      "subscribers": 0,
+      "avg_monthly_gb": NaN,
+      "avg_cap_utilization_pct": NaN
+    }
+  ],
+  "top_at_risk_cities_by_tickets": [
+    {
+      "city": "Jaipur",
+      "total_subscribers": 144,
+      "total_tickets": 233,
+      "tickets_per_subscriber": 1.62,
+      "churn_rate_pct": 24.15
+    },
+    {
+      "city": "Pune",
+      "total_subscribers": 220,
+      "total_tickets": 344,
+      "tickets_per_subscriber": 1.56,
+      "churn_rate_pct": 13.64
+    },
+    {
+      "city": "Kolkata",
+      "total_subscribers": 224,
+      "total_tickets": 341,
+      "tickets_per_subscriber": 1.52,
+      "churn_rate_pct": 24.49
+    },
+    {
+      "city": "Hyderabad",
+      "total_subscribers": 268,
+      "total_tickets": 404,
+      "tickets_per_subscriber": 1.51,
+      "churn_rate_pct": 18.82
+    },
+    {
+      "city": "Delhi",
+      "total_subscribers": 455,
+      "total_tickets": 676,
+      "tickets_per_subscriber": 1.49,
+      "churn_rate_pct": 22.29
+    },
+    {
+      "city": "Bengaluru",
+      "total_subscribers": 418,
+      "total_tickets": 615,
+      "tickets_per_subscriber": 1.47,
+      "churn_rate_pct": 19.89
+    },
+    {
+      "city": "Mumbai",
+      "total_subscribers": 397,
+      "total_tickets": 583,
+      "tickets_per_subscriber": 1.47,
+      "churn_rate_pct": 22.21
+    },
+    {
+      "city": "Chennai",
+      "total_subscribers": 274,
+      "total_tickets": 386,
+      "tickets_per_subscriber": 1.41,
+      "churn_rate_pct": 18.56
+    }
+  ]
+}

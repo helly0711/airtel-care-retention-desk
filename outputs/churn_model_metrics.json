@@ -1,0 +1,91 @@
+{
+  "leakage_check_passed": true,
+  "excluded_leakage_columns": [
+    "cancellation_reason",
+    "churned",
+    "retention_offer_declined",
+    "subscriber_id"
+  ],
+  "train_size": 1920,
+  "test_size": 480,
+  "models": {
+    "logistic_balanced": {
+      "roc_auc": 0.9188,
+      "pr_auc": 0.7194,
+      "f1_at_0_50": 0.6207,
+      "precision_at_0_50": 0.5,
+      "recall_at_0_50": 0.8182,
+      "savings_at_0_50": {
+        "tp": 54,
+        "fp": 54,
+        "fn": 12,
+        "tn": 360,
+        "targeted": 108,
+        "net_savings_inr": 27540.0
+      }
+    },
+    "logistic_smote": {
+      "roc_auc": 0.9162,
+      "pr_auc": 0.7093,
+      "f1_at_0_50": 0.6082,
+      "precision_at_0_50": 0.4952,
+      "recall_at_0_50": 0.7879,
+      "savings_at_0_50": {
+        "tp": 52,
+        "fp": 53,
+        "fn": 14,
+        "tn": 361,
+        "targeted": 105,
+        "net_savings_inr": 26370.0
+      }
+    },
+    "random_forest": {
+      "roc_auc": 0.9086,
+      "pr_auc": 0.6907,
+      "f1_at_0_50": 0.6143,
+      "precision_at_0_50": 0.5811,
+      "recall_at_0_50": 0.6515,
+      "savings_at_0_50": {
+        "tp": 43,
+        "fp": 31,
+        "fn": 23,
+        "tn": 383,
+        "targeted": 74,
+        "net_savings_inr": 23730.0
+      }
+    },
+    "hist_gradient_boosting": {
+      "roc_auc": 0.9069,
+      "pr_auc": 0.7043,
+      "f1_at_0_50": 0.5872,
+      "precision_at_0_50": 0.7442,
+      "recall_at_0_50": 0.4848,
+      "savings_at_0_50": {
+        "tp": 32,
+        "fp": 11,
+        "fn": 34,
+        "tn": 403,
+        "targeted": 43,
+        "net_savings_inr": 19470.0
+      }
+    }
+  },
+  "best_model": "logistic_balanced",
+  "cost_assumptions_inr": {
+    "offer_cost_inr": 150.0,
+    "retention_success_rate": 0.45,
+    "value_saved_per_retained_inr": 1800.0,
+    "tp_net_gain_inr": 660.0,
+    "fp_net_cost_inr": 150.0
+  },
+  "optimal_threshold": {
+    "tp": 55,
+    "fp": 58,
+    "fn": 11,
+    "tn": 356,
+    "targeted": 113,
+    "net_savings_inr": 27600.0,
+    "threshold": 0.48,
+    "f1": 0.6145
+  }
+}

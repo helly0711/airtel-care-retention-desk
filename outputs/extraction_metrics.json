@@ -1,0 +1,7 @@
+{
+  "total_tickets": 3582,
+  "valid_first_try": 2734,
+  "recovered_on_retry": 760,
+  "permanent_failures": 88,
+  "overall_success_rate": 0.9754
+}

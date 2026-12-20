@@ -1,0 +1,15 @@
+{
+  "raw_rows": 2450,
+  "exact_duplicates_removed": 30,
+  "stale_duplicates_removed": 20,
+  "unique_subscribers": 2400,
+  "missing_charges": 60,
+  "nonpositive_charges": 8,
+  "missing_tenure": 90,
+  "impossible_tenure": 6,
+  "missing_support_calls": 25,
+  "orphan_plan_ids": 7,
+  "missing_plan_ids": 5,
+  "billing_inconsistencies_fixed": 110,
+  "unparseable_signup_dates": 18
+}

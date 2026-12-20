@@ -1,0 +1,9 @@
+city,total_subscribers,total_tickets,tickets_per_subscriber,churn_rate_pct
+Jaipur,144,233,1.62,24.15
+Pune,220,344,1.56,13.64
+Kolkata,224,341,1.52,24.49
+Hyderabad,268,404,1.51,18.82
+Delhi,455,676,1.49,22.29
+Bengaluru,418,615,1.47,19.89
+Mumbai,397,583,1.47,22.21
+Chennai,274,386,1.41,18.56

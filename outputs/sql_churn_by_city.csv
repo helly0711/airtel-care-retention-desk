@@ -1,0 +1,9 @@
+city,subscribers,churned_count,churn_rate_pct,churned_mrr_inr
+Kolkata,224,37,16.52,31843
+Mumbai,397,62,15.62,47108
+Delhi,455,67,14.73,49453
+Pune,220,28,12.73,22862
+Hyderabad,268,34,12.69,29296
+Jaipur,144,18,12.5,15122
+Bengaluru,418,52,12.44,44928
+Chennai,274,34,12.41,27456

@@ -1,0 +1,4 @@
+contract,subscribers,churned_count,churn_rate_pct,avg_monthly_charges_inr,avg_tenure_months
+month-to-month,1298,267,20.57,643.74,24.2
+one-year,619,45,7.27,665.07,31.9
+two-year,483,20,4.14,635.75,42.0
